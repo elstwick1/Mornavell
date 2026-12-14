@@ -26,13 +26,26 @@ Why this is being tested:
 
 The initial offer, target segment and pilot price are not locked. Customer interviews and paid pilots must determine whether this is worth pursuing.
 
-Start here:
+## Start here
+
+**Strategy and market**
 - [Market opportunity](docs/research/market-opportunity.md)
 - [Competitor landscape](docs/research/competitor-landscape.md)
 - [Opportunity scorecard](docs/strategy/opportunity-scorecard.md)
 - [Initial offer hypothesis](docs/business-model/initial-offer.md)
+
+**Customer validation and acquisition**
 - [Customer discovery plan](docs/validation/customer-discovery.md)
+- [Prospect shortlist — 12 public-profile candidates](docs/research/prospect-shortlist.md)
+- [Prospect qualification rubric](docs/validation/prospect-qualification-rubric.md)
+- [Prospect tracker](docs/validation/prospect-tracker.md)
+- [Outreach playbook and message templates](docs/go-to-market/outreach-playbook.md)
 - [30-day execution roadmap](docs/roadmap/30-day-execution.md)
+- [7-day prospect validation sprint](docs/roadmap/7-day-prospect-validation.md)
+
+**Delivery**
+- [Delivery workflow](docs/operations/delivery-workflow.md)
+- [Sample product-page audit worksheet](docs/operations/sample-product-page-audit.md)
 
 ## Operating principles
 
@@ -49,13 +62,19 @@ Start here:
 
 - `docs/strategy/` — venture thesis, opportunity scorecard and decision log.
 - `docs/brand/` — brand story, identity direction, voice, and usage rules.
-- `docs/research/` — market opportunity and competitor landscape.
+- `docs/research/` — market research, competitor landscape and prospect research.
 - `docs/business-model/` — offer, pricing hypotheses and revenue model.
-- `docs/go-to-market/` — organic distribution and acquisition.
-- `docs/validation/` — customer discovery and paid validation.
-- `docs/operations/` — delivery workflow, fulfillment, support and governance.
-- `docs/roadmap/` — milestones, priorities and execution plan.
+- `docs/go-to-market/` — organic distribution, acquisition and outreach.
+- `docs/validation/` — customer discovery, qualification and prospect tracking.
+- `docs/operations/` — delivery workflow, audit checklist, fulfillment and support.
+- `docs/roadmap/` — milestones, priorities and execution plans.
 - `docs/governance/` — assumptions, risks and operating guardrails.
+
+## Research and prospecting caveat
+
+The prospect shortlist is desk research from public business/industry profiles. Inclusion is not evidence of current activity, a product-page problem, buying intent, affordability, or consent to outreach. Manually verify each business and use only its official public contact route before contacting. Do not scrape private personal data or send bulk messages.
+
+The Rp199,000–Rp399,000 pilot price is a test hypothesis, not a validated market price. Do not promise sales, conversion or ranking improvements.
 
 ## Naming and legal status
 
