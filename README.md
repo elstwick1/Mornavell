@@ -11,9 +11,28 @@ This repository is the source of truth for the venture's strategy, brand system,
 - **Role:** Independent parent venture.
 - **Market orientation:** Indonesia-first, designed to expand globally.
 - **Scope:** A coherent digital venture spanning products, platforms, media, community, and customer-facing operations.
-- **Stage:** Foundation and validation. No specific product or revenue model is treated as approved until documented as a decision.
+- **Stage:** Market research and customer validation. The first-business direction below is a test hypothesis, not validated demand.
 
 MORNAVELL is not a child brand of ORVETHEN or ELSTWICK.
+
+## Current first-business hypothesis
+
+A productized **Product Page Improvement Sprint** for Indonesian small product sellers: review and improve a limited number of marketplace product pages, product copy and visual assets using client-confirmed facts.
+
+Why this is being tested:
+- Public research identifies MSME gaps in e-commerce skills, product presentation, branding, online visibility and customer engagement.
+- Existing providers sell marketplace optimization and social-media services, confirming an active service category but also meaningful competition.
+- A bounded service can be sold and delivered before building software.
+
+The initial offer, target segment and pilot price are not locked. Customer interviews and paid pilots must determine whether this is worth pursuing.
+
+Start here:
+- [Market opportunity](docs/research/market-opportunity.md)
+- [Competitor landscape](docs/research/competitor-landscape.md)
+- [Opportunity scorecard](docs/strategy/opportunity-scorecard.md)
+- [Initial offer hypothesis](docs/business-model/initial-offer.md)
+- [Customer discovery plan](docs/validation/customer-discovery.md)
+- [30-day execution roadmap](docs/roadmap/30-day-execution.md)
 
 ## Operating principles
 
@@ -28,24 +47,15 @@ MORNAVELL is not a child brand of ORVETHEN or ELSTWICK.
 
 ## Repository map
 
-The documentation will grow into these areas as decisions are validated:
-
-- `docs/strategy/` — positioning, customer, market, and business model.
+- `docs/strategy/` — venture thesis, opportunity scorecard and decision log.
 - `docs/brand/` — brand story, identity direction, voice, and usage rules.
-- `docs/research/` — competitor, demand, distribution, and clearance research.
-- `docs/architecture/` — venture, product, data, and system architecture.
-- `docs/operations/` — workflows, fulfillment, support, and governance.
-- `docs/roadmap/` — milestones, priorities, risks, and decision log.
-
-Do not treat a proposed folder or document as an approved decision until its contents are reviewed.
-
-## Initial priorities
-
-1. Define the venture thesis and target customer.
-2. Identify a narrow, validated first offer with a practical route to distribution and revenue.
-3. Compare business models by startup cost, time to first revenue, operational burden, and scalability.
-4. Establish the brand system and digital presence only after the positioning is coherent.
-5. Build the smallest viable operating workflow and measure real customer response.
+- `docs/research/` — market opportunity and competitor landscape.
+- `docs/business-model/` — offer, pricing hypotheses and revenue model.
+- `docs/go-to-market/` — organic distribution and acquisition.
+- `docs/validation/` — customer discovery and paid validation.
+- `docs/operations/` — delivery workflow, fulfillment, support and governance.
+- `docs/roadmap/` — milestones, priorities and execution plan.
+- `docs/governance/` — assumptions, risks and operating guardrails.
 
 ## Naming and legal status
 
