@@ -25,6 +25,7 @@ The proposed pilot price range Rp199,000–Rp399,000 is a test hypothesis, not a
 ## Start here — venture strategy
 
 - [Complete venture blueprint](docs/strategy/venture-blueprint.md)
+- [Wide Research master execution blueprint package](docs/mornavell-blueprint/MORNAVELL-master-execution-blueprint.md)
 - [Venture thesis](docs/strategy/venture-thesis.md)
 - [Opportunity scorecard](docs/strategy/opportunity-scorecard.md)
 - [Decision log](docs/strategy/decision-log.md)
