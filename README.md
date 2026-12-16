@@ -39,6 +39,16 @@ The proposed pilot price range Rp199,000–Rp399,000 is a test hypothesis, not a
 
 Brand direction is provisional. No final logo, trademark clearance, domain registration or public launch is claimed.
 
+## Intellectual property and brand protection
+
+- [IP protection and filing readiness pack](docs/legal/README.md)
+- [Copyright work register](docs/legal/copyright-work-register.md)
+- [Trademark clearance checklist](docs/legal/trademark-clearance-checklist.md)
+- [Ownership and contributor evidence](docs/legal/ownership-and-contributor-evidence.md)
+- [Brand credibility and public claims policy](docs/legal/brand-credibility-and-claims-policy.md)
+
+The legal pack is preparatory only. No copyright or trademark application has been filed, no mark is claimed as cleared, and no filing or payment is authorized. Copyright recordation and trademark registration are separate routes.
+
 ## Product and customer experience
 
 - [Product strategy](docs/product/product-strategy.md)
@@ -102,10 +112,14 @@ The architecture is a phased proposal. No app, domain, database, bucket, identit
 8. Back up before production data changes and obtain explicit approval.
 9. Avoid unnecessary CI/CD and paid deployment pipelines.
 10. Automate only stable, repeated workflows.
+11. Never claim legal clearance, registration, ownership or customer outcomes without verifiable evidence.
+12. No legal filing, payment or paid service without explicit approval.
 
 ## Research and legal caveats
 
 Market reports and competitor listings provide context, not proof of MORNAVELL demand. Pilot price is unvalidated. Public prospect profiles are discovery sources, not verified active leads. MORNAVELL is a selected strategic working name; trademark, domain and social-handle status must be rechecked directly before registration or public launch.
+
+Copyright protects qualifying original works, while trademark registration is the relevant route for protecting a commercial brand sign. The IP preparation pack does not establish ownership, legal clearance or registration. Confirm current official DJKI requirements and fees before filing.
 
 Platform free allowances and terms change. Review current provider pricing and billing before enabling any service. A free allowance does not guarantee zero cost if limits are exceeded or paid billing is activated.
 
@@ -113,6 +127,7 @@ Platform free allowances and terms change. Review current provider pricing and b
 
 - docs/strategy — venture thesis, blueprint, opportunity and decisions
 - docs/brand — positioning and visual identity
+- docs/legal — copyright, trademark, ownership evidence and brand credibility
 - docs/research — market, competitors and prospects
 - docs/product — product definition, requirements, UX and IA
 - docs/business-model — offer and economics
